@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Aiden Schembri&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 131, Total Commits  : 13757, Total PRs: 1069, Total Issues: 236, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 131, Total Commits  : 13786, Total PRs: 1070, Total Issues: 236, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.81121944811393;
+        stroke-dashoffset: 34.81115891891044;
       }
     }
   
